@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maverick AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="grid-overlay"></span>
+    <span class="noise-overlay"></span>
+  </div>
+
+  <div class="app">
+    <header class="app-header">
+      <div class="brand-mark" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div>
+        <h1>Maverick AI</h1>
+        <p class="subtitle">A cinematic chat experience powered by Groq</p>
+      </div>
+    </header>
+
+    <main class="chat-container">
+      <div id="message-area" class="message-area" aria-live="polite">
+        <div class="message ai-message">
+          <span class="message-label">Maverick AI</span>
+          <p>Hello! Type a message below to get started.</p>
+        </div>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <input
+          id="message-input"
+          type="text"
+          placeholder="Type your message..."
+          autocomplete="off"
+          aria-label="Message input"
+        />
+        <button type="submit" id="send-button">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
